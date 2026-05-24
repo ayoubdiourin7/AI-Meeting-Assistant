@@ -1,0 +1,25 @@
+audio:
+  chunk_duration_minutes: 10
+  max_file_size_mb: 25
+
+whisper:
+  model_size: "base"
+  language: "auto"
+  device: "cuda"
+
+diarization:
+  enabled: true
+  model: "pyannote/speaker-diarization-3.1"
+  min_speakers: 2
+  max_speakers: 10
+
+llm:
+  provider: "openai"
+  model: "gpt-4o"
+  temperature: 0.1
+  max_tokens: 4000
+
+report:
+  default_template: "default"
+  output_formats: ["markdown", "html", "pdf"]
+  include_transcript: true

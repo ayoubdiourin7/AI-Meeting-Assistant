@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-assistant"
+version = "0.1.0"
+description = "CLI for meeting transcription, diarization, and report generation."
+requires-python = ">=3.10"
+
+[project.scripts]
+meeting-assistant = "meeting_assistant.cli:app"

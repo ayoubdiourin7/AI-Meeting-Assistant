@@ -1,0 +1,5 @@
+openai-whisper==20250625
+openai==2.38.0
+PyYAML==6.0.3
+pyannote.audio==4.0.4
+typer==0.25.1
